@@ -71,7 +71,7 @@ function NugKeyFeedback:CreateFeedbackButton(autoKeyup)
 
     if db.enablePushEffect then
         local pushedCircle = CreateFrame("Frame", nil, mirror)
-        local size = db.mirrorSize
+        local size = 45 -- db.mirrorSize
         pushedCircle:SetSize(size, size)
         pushedCircle:SetPoint("CENTER", 0, 0)
         local pctex = pushedCircle:CreateTexture(nil, "OVERLAY")
